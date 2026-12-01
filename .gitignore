@@ -1,0 +1,256 @@
+# =============================================================================
+# LifeOS (mydays) — Open Source .gitignore
+# Flutter + Firebase + multi-platform (Android / iOS / macOS / Windows / Linux)
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# OS junk
+# -----------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+*.temp
+
+# -----------------------------------------------------------------------------
+# IDEs & editors
+# -----------------------------------------------------------------------------
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+*.sublime-project
+.atom/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# VS Code — keep shared recommendations if you add them later; ignore local state
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+!.vscode/launch.json.example
+
+# Cursor / AI tooling (local only)
+.cursor/
+.claude/
+.codex/
+.windsurf/
+
+# -----------------------------------------------------------------------------
+# Dart / Flutter
+# -----------------------------------------------------------------------------
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+.pub-preload-cache/
+build/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.flutter-plugins-dependencies
+.widget_preview/
+
+# Coverage & test artifacts
+coverage/
+test/.test_coverage.dart
+*.lcov
+
+# Symbolication / obfuscation
+app.*.symbols
+app.*.map.json
+
+# FVM (Flutter Version Management)
+.fvm/
+.fvmrc
+
+# Generated (uncomment if you adopt build_runner and generate in CI)
+# *.g.dart
+# *.freezed.dart
+# *.mocks.dart
+
+# Local package overrides
+pubspec_overrides.yaml
+
+# -----------------------------------------------------------------------------
+# Android
+# -----------------------------------------------------------------------------
+**/android/**/gradle-wrapper.jar
+**/android/.gradle
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.java
+**/android/.cxx/
+**/android/app/debug
+**/android/app/profile
+**/android/app/release
+
+# Signing — NEVER commit keystores or passwords
+**/android/key.properties
+**/*.jks
+**/*.keystore
+**/*.p12
+**/*.mobileprovision
+
+# -----------------------------------------------------------------------------
+# iOS / macOS (Xcode)
+# -----------------------------------------------------------------------------
+**/ios/**/*.mode1v3
+**/ios/**/*.mode2v3
+**/ios/**/*.moved-aside
+**/ios/**/*.pbxuser
+**/ios/**/*.perspectivev3
+**/ios/**/*sync/
+**/ios/**/.sconsign.dblite
+**/ios/**/.tags*
+**/ios/**/.vagrant/
+**/ios/**/DerivedData/
+**/ios/**/Icon?
+**/ios/**/Pods/
+**/ios/**/.symlinks/
+**/ios/**/profile
+**/ios/**/xcuserdata
+**/ios/**/.generated/
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/ios/**/dgph
+
+**/macos/**/Flutter/ephemeral/
+**/macos/**/Pods/
+**/macos/**/xcuserdata/
+**/macos/**/dgph
+**/macos/Flutter/ephemeral/
+**/macos/Flutter/Flutter-Debug.xcconfig
+# keep committed xcconfigs that are project sources; ephemeral stays ignored above
+
+# -----------------------------------------------------------------------------
+# Windows / Linux
+# -----------------------------------------------------------------------------
+**/windows/flutter/ephemeral/
+**/linux/flutter/ephemeral/
+**/windows/**/*.suo
+**/windows/**/*.user
+**/windows/**/*.userosscache
+**/windows/**/*.sln.docstates
+**/windows/**/x64/
+**/windows/**/x86/
+**/windows/**/*.[Cc]ache
+!**/windows/**/*.[Cc]ache/
+
+# -----------------------------------------------------------------------------
+# Firebase & secrets (critical for open source)
+# Contributors must use their OWN Firebase project.
+# See lib/firebase_options.example.dart and DEVELOPMENT.md
+# -----------------------------------------------------------------------------
+
+# Generated / personal FlutterFire options (do not publish your project binding)
+lib/firebase_options.dart
+lib/firebase_options_*.dart
+!lib/firebase_options.example.dart
+
+# Native Firebase config files
+**/google-services.json
+**/GoogleService-Info.plist
+**/GoogleService-Info*.plist
+firebase_app_id_file.json
+**/firebase_app_id_file.json
+
+# Firebase CLI local project link (points at YOUR cloud project)
+.firebaserc
+
+# Keep firebase.json, firestore.rules, and indexes tracked (no secrets)
+
+# Service accounts & admin credentials — NEVER commit
+**/serviceAccount*.json
+**/service-account*.json
+**/*-firebase-adminsdk-*.json
+**/firebase-adminsdk*.json
+
+# Environment / API keys
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.p8
+secrets/
+**/secrets/
+
+# Optional AI keys / third-party tokens
+**/api_keys.dart
+**/secrets.dart
+**/local_config.dart
+
+# -----------------------------------------------------------------------------
+# Local app data / caches
+# -----------------------------------------------------------------------------
+*.hive
+*.hive.lock
+*.box
+*.box.lock
+
+# -----------------------------------------------------------------------------
+# CI / packaging / misc tooling
+# -----------------------------------------------------------------------------
+.fastlane/report.xml
+.fastlane/Preview.html
+.fastlane/screenshots/**/*.png
+.fastlane/test_output
+**/fastlane/Preview.html
+**/fastlane/report.xml
+**/fastlane/screenshots
+**/fastlane/test_output
+
+# Node tooling if added later (Cloud Functions, docs)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-store/
+
+# Python tooling if added later
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs
+*.log
+logs/
+
+# Archives
+*.apk
+*.aab
+*.ipa
+*.app
+*.dSYM.zip
+*.dSYM
